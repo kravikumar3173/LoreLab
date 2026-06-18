@@ -1,0 +1,16 @@
+{
+  "name": "lorelab-root",
+  "private": true,
+  "workspaces": [
+    "frontend",
+    "backend"
+  ],
+  "scripts": {
+    "dev": "npx concurrently \"npm run dev -w frontend\" \"npm run dev -w backend\"",
+    "build": "npm run build --workspaces --if-present",
+    "start": "npm run start -w backend"
+  },
+  "devDependencies": {
+    "concurrently": "^10.0.3"
+  }
+}

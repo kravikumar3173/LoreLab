@@ -1,0 +1,94 @@
+[
+  {
+    "id": "f9973dcd-a8d8-4b34-9067-95bc25cd77f0",
+    "inputHash": "6601495c892c8e4e17df091057f4d01d",
+    "inputType": "image",
+    "rawInput": "",
+    "imageUrl": "/uploads/image-1781598746113-195054763",
+    "platform": "Screenshot",
+    "title": "Trump Tells Israel: Chill",
+    "timeline": [
+      "The Spark: The drama started with a statement from Trump's office, advising Israel against attacking Lebanon, amidst rising tensions between Israel and Hezbollah.",
+      "The Escalation: The situation escalated as Israel had previously claimed the strikes were in response to Hezbollah's aggression, while Trump suggested a potential peace deal with Iran was 'within reach', potentially contradicting Israel's stance.",
+      "The Climax: The climax of the drama involves the public disagreement between the US and Israel on how to handle the situation with Lebanon and Iran, with Trump's statement possibly undermining Israel's military actions.",
+      "The Aftermath: Currently, the public consensus is divided, with some supporting Trump's push for peace and others backing Israel's right to defend itself, leading to a complex geopolitical situation."
+    ],
+    "keyPeople": [
+      {
+        "name": "Donald Trump",
+        "role": "The Peacemaker",
+        "side": "Neutral"
+      },
+      {
+        "name": "Benjamin Netanyahu",
+        "role": "The Defender",
+        "side": "Side A"
+      }
+    ],
+    "sides": [
+      {
+        "label": "The Hawks",
+        "argument": "This side, likely supported by Netanyahu, believes that Israel has the right to defend itself against Hezbollah's attacks and that any peace deal with Iran must prioritize Israel's security concerns. They argue that Trump's statement undermines Israel's ability to protect its citizens and may embolden Hezbollah to continue its aggressive actions."
+      },
+      {
+        "label": "The Doves",
+        "argument": "This side, potentially backed by Trump, advocates for a peaceful resolution to the conflict, suggesting that a deal with Iran could reduce tensions in the region and prevent further violence. They contend that Israel's military actions, while understandable, might exacerbate the situation and that diplomacy is the better path forward."
+      }
+    ],
+    "sentiment": "divided",
+    "origin": "The drama originates from the long-standing conflict between Israel and Hezbollah, with the US attempting to broker peace in the region. The complex history of US-Israel relations, combined with Trump's unpredictable foreign policy approach, has led to this public disagreement. The situation is further complicated by the involvement of Iran, a key player in the region with significant influence over Hezbollah.",
+    "verdict": "Trump's statement has put Israel in a difficult position, potentially undermining its military actions. However, it also reflects a genuine effort to achieve peace in the region. Ultimately, the biggest L is taken by those who fail to consider the complexities of the situation, while the true winner will be the side that successfully navigates the treacherous landscape of Middle Eastern politics. The drama serves as a reminder of the challenges of international diplomacy.",
+    "dramaScore": 8,
+    "category": "Politics",
+    "isSensitive": false,
+    "isOfflineFallback": false,
+    "searchCount": 2,
+    "createdAt": "2026-06-16T08:32:32.311Z"
+  },
+  {
+    "id": "943d4725-4044-4e66-8f88-5a5dcea5d1be",
+    "inputHash": "ef7e5dca86317a7136539651447208b7",
+    "inputType": "image",
+    "rawInput": "",
+    "imageUrl": "/uploads/image-1781598793611-713979023",
+    "platform": "Screenshot",
+    "title": "ಟ್ರಂಪ್ ಮತ್ತು ಇಸ್ರೇಲ್ ನಡುವಿನ ನಾಟಕ",
+    "timeline": [
+      "ನಾಟಕವು ಪ್ರಾರಂಭವಾದಾಗ, ಅಮೇರಿಕಾದ ಮಾಜಿ ಅಧ್ಯಕ್ಷ ಡೊನಾಲ್ಡ್ ಟ್ರಂಪ್ ಇಸ್ರೇಲ್‌ಗೆ ಲೆಬನಾನ್ ಮೇಲೆ ದಾಳಿ ನಡೆಸಬೇಡಿ ಎಂದು ಸೂಚಿಸಿದರು. ಇದು ಇಸ್ರೇಲ್ ಮತ್ತು ಇರಾನ್ ನಡುವಿನ ಶಾಂತಿ ಒಪ್ಪಂದಕ್ಕೆ ಕಾರಣವಾಯಿತು.",
+      "ನಾಟಕವು ಹೆಚ್ಚು ತೀವ್ರಗೊಂಡಾಗ, ಇಸ್ರೇಲ್ ಪ್ರಧಾನ ಮಂತ್ರಿ ಬೆಂಜಮಿನ್ ನೆತನ್ಯಾಹುವಿನ ಕಚೇರಿಯು ಮುಂದೆ ಹೆಚ್ಚುವರಿ ದಾಳಿಗಳನ್ನು ಹೆಚ್ಚಿಸಲಾಗುವುದು ಎಂದು ಘೋಷಿಸಿತು.",
+      "ನಾಟಕವು ತುತ್ತತುದಿಯಲ್ಲಿದ್ದಾಗ, ಟ್ರಂಪ್ ಮತ್ತು ಇಸ್ರೇಲ್ ನಡುವಿನ ಉತ್ತರಗಳು ಮತ್ತು ಆರೋಪಗಳು ಹೆಚ್ಚಾಗಿ ಕಂಡುಬಂದವು.",
+      "ನಾಟಕವು ಈಗ ಸ್ಥಿರಗೊಂಡಿದೆ, ಮತ್ತು ಜನರು ಈ ನಾಟಕದ ಬಗ್ಗೆ ವಿವಿಧ ಅಭಿಪ್ರಾಯಗಳನ್ನು ಹೊಂದಿದ್ದಾರೆ."
+    ],
+    "keyPeople": [
+      {
+        "name": "ಡೊನಾಲ್ಡ್ ಟ್ರಂಪ್",
+        "role": "ಶಾಂತಿ ಪ್ರತಿಪಾದಕ",
+        "side": "ನ್ಯೂಟ್ರಲ್"
+      },
+      {
+        "name": "ಬೆಂಜಮಿನ್ ನೆತನ್ಯಾಹು",
+        "role": "ಇಸ್ರೇಲ್ ಪ್ರಧಾನ ಮಂತ್ರಿ",
+        "side": "ಸೈಡ್ ಎ"
+      }
+    ],
+    "sides": [
+      {
+        "label": "ಟ್ರಂಪ್ ಬಣ",
+        "argument": "ಟ್ರಂಪ್ ಬಣದವರು ಅವರ ಶಾಂತಿ ಪ್ರತಿಪಾದನೆಯನ್ನು ಬೆಂಬಲಿಸುತ್ತಾರೆ ಮತ್ತು ಇಸ್ರೇಲ್ ಮತ್ತು ಇರಾನ್ ನಡುವಿನ ಶಾಂತಿ ಒಪ್ಪಂದವನ್ನು ಬೆಂಬಲಿಸುತ್ತಾರೆ. ಅವರು ಈ ಒಪ್ಪಂದವು ಪ್ರದೇಶದಲ್ಲಿ ಶಾಂತಿ ಮತ್ತು ಸ್ಥಿರತೆಯನ್ನು ತರುತ್ತದೆ ಎಂದು ನಂಬುತ್ತಾರೆ."
+      },
+      {
+        "label": "ಇಸ್ರೇಲ್ ಬಣ",
+        "argument": "ಇಸ್ರೇಲ್ ಬಣದವರು ಟ್ರಂಪ್‌ನ ಶಾಂತಿ ಪ್ರತಿಪಾದನೆಯನ್ನು ವಿರೋಧಿಸುತ್ತಾರೆ ಮತ್ತು ಅವರು ತಮ್ಮ ರಾಷ್ಟ್ರೀಯ ಭದ್ರತೆಗೆ ಪ್ರಾಧಾನ್ಯತೆ ನೀಡುತ್ತಾರೆ. ಅವರು ಈ ಒಪ್ಪಂದವು ಅವರ ರಾಷ್ಟ್ರದ ಭದ್ರತೆಗೆ ಅಪಾಯಕಾರಿ ಎಂದು ನಂಬುತ್ತಾರೆ."
+      }
+    ],
+    "sentiment": "confused",
+    "origin": "",
+    "verdict": "",
+    "dramaScore": 5,
+    "category": "Other",
+    "isSensitive": false,
+    "isOfflineFallback": false,
+    "searchCount": 1,
+    "createdAt": "2026-06-16T08:33:23.041Z"
+  }
+]

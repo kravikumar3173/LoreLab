@@ -1,0 +1,138 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Syne:wght@700;800&family=JetBrains+Mono:wght@400;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Inter', sans-serif;
+  --font-display: 'Syne', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+}
+
+:root {
+  /* Colors — Dark Mode (default) */
+  --bg-primary:      #0A0A0F;
+  --bg-secondary:    #111118;
+  --bg-elevated:     #1A1A24;
+  --bg-hover:        #1F1F2E;
+  --accent-red:      #FF3B5C;
+  --accent-red-dim:  rgba(255, 59, 92, 0.12);
+  --accent-red-glow: rgba(255, 59, 92, 0.25);
+  --accent-purple:   #A855F7;
+  --accent-purple-dim: rgba(168, 85, 247, 0.12);
+  --accent-amber:    #F59E0B;
+  --accent-green:    #22C55E;
+  --accent-blue:     #3B82F6;
+  --accent-blue-dim: rgba(59, 130, 246, 0.12);
+  --text-primary:    #F0F0F5;
+  --text-secondary:  #9999AA;
+  --text-muted:      #55556A;
+  --border:          #2A2A38;
+  --border-hover:    #3A3A50;
+
+  /* Colors — Light Mode */
+  --bg-primary-light:    #F5F5FA;
+  --bg-secondary-light:  #FFFFFF;
+  --bg-elevated-light:   #EAEAEF;
+  --bg-hover-light:      #E0E0E8;
+  --text-primary-light:  #0F0F14;
+  --text-secondary-light:#4E4E5A;
+  --border-light:        #D6D6E0;
+
+  /* Radius */
+  --radius-sm:   8px;
+  --radius-md:   12px;
+  --radius-lg:   16px;
+  --radius-xl:   24px;
+}
+
+[data-theme="light"] {
+  --bg-primary:   var(--bg-primary-light);
+  --bg-secondary: var(--bg-secondary-light);
+  --bg-elevated:  var(--bg-elevated-light);
+  --bg-hover:     var(--bg-hover-light);
+  --text-primary: var(--text-primary-light);
+  --text-secondary: var(--text-secondary-light);
+  --border:       var(--border-light);
+}
+
+body {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  transition: background-color 0.2s ease, color 0.2s ease;
+  overflow-x: hidden;
+}
+
+/* Ensure form controls and interactive elements inherit the default font stack */
+button,
+input,
+optgroup,
+select,
+textarea {
+  font-family: inherit;
+}
+
+.theme-transition {
+  transition: all 0.2s ease;
+}
+
+/* Custom CSS helper utilities matching our design system tokens */
+
+.bg-primary-theme { background-color: var(--bg-primary); }
+.bg-secondary-theme { background-color: var(--bg-secondary); }
+.bg-elevated-theme { background-color: var(--bg-elevated); }
+.bg-hover-theme { background-color: var(--bg-hover); }
+
+.text-primary-theme { color: var(--text-primary); }
+.text-secondary-theme { color: var(--text-secondary); }
+.text-muted-theme { color: var(--text-muted); }
+
+.border-theme { border-color: var(--border); }
+.border-hover-theme { border-color: var(--border-hover); }
+
+/* Custom Font classes */
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-sans-theme {
+  font-family: var(--font-sans);
+}
+
+.font-mono-theme {
+  font-family: var(--font-mono);
+}
+
+/* Accent styles */
+.accent-glow {
+  box-shadow: 0 0 24px var(--accent-red-dim);
+}
+
+.accent-glow-hover:hover {
+  box-shadow: 0 0 32px var(--accent-red-glow);
+}
+
+/* Shimmer animation sweep */
+.shimmer-sweep {
+  position: relative;
+  overflow: hidden;
+}
+
+.shimmer-sweep::after {
+  content: '';
+  position: absolute;
+  top: 0; right: 0; bottom: 0; left: 0;
+  transform: translateX(-100%);
+  background-image: linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0) 0%,
+    rgba(255, 255, 255, 0.25) 50%,
+    rgba(255, 255, 255, 0) 100%
+  );
+  animation: sweep 2.5s infinite;
+}
+
+@keyframes sweep {
+  100% {
+    transform: translateX(100%);
+  }
+}

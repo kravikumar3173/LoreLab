@@ -1,0 +1,6 @@
+{
+  "name": "LoreLab",
+  "description": "An AI-powered internet drama explainer tool. Paste text or upload screenshots to get structured analysis, drama scores, and neutral verdicts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
